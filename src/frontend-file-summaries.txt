@@ -1,0 +1,6 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the ValentinePrompt component in a centered, full-screen layout.",
+  "frontend/src/components/ValentinePrompt.tsx": "Interactive Valentine's Day proposal component with an evasive \"No\" button that moves on hover/touch and a celebratory success view with the meme image when \"Yes\" is clicked.",
+  "frontend/src/index.css": "Global styles with a romantic pink and white OKLCH color system, gradient background, and custom animations for the Valentine's theme.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with romantic color tokens (pink/white palette) and custom design system for the Valentine's page."
+}

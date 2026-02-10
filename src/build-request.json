@@ -1,0 +1,22 @@
+{
+  "kind": "build_request",
+  "title": "Valentine prompt page (already implemented)",
+  "priority": "normal",
+  "requirements": [],
+  "constraints": [
+    "Do not modify files under frontend/src/components/ui (read-only Shadcn UI sources); compose them instead if needed.",
+    "Do not edit immutable authentication hooks: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, and frontend/src/main.tsx.",
+    "Keep all backend logic (if any is added later) inside the single Motoko actor in backend/main.mo; do not introduce additional backend services.",
+    "Render the celebratory meme image as a static frontend asset and do not fetch it from the backend."
+  ],
+  "nonGoals": [
+    "Add backend persistence, databases, or multi-canister architecture.",
+    "Add third-party authentication providers beyond Internet Identity.",
+    "Add real-time features (WebSockets), messaging, notifications, or email.",
+    "Change the app into a multi-page experience or add additional prompts beyond the single Valentine question."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

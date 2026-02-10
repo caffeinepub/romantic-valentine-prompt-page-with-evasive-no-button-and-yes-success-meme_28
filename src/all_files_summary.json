@@ -1,0 +1,15 @@
+{
+  "backend/main.mo": "Minimal Motoko canister actor with no methods.",
+  "feature_evidence.json": "Empty feature evidence report structure.",
+  "frontend-file-summaries.txt": "Text file containing summaries of key frontend source files.",
+  "frontend/index.css": "Tailwind base styles and OKLCH variable theme definitions for light/dark UI.",
+  "frontend/index.html": "Base HTML page mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Root React component rendering ValentinePrompt centered on the page.",
+  "frontend/src/components/ValentinePrompt.tsx": "Interactive Valentine prompt with moving No button and success screen on Yes.",
+  "frontend/src/hooks/useActor.ts": "React hook creating and managing backend actors tied to Internet Identity state.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context and hook managing Internet Identity authentication and stored identities.",
+  "frontend/src/index.css": "Romantic-themed Tailwind variables and animations for the frontend.",
+  "frontend/src/main.tsx": "React entry point wrapping App with InternetIdentity and query providers.",
+  "frontend/tailwind.config.js": "Tailwind config adding OKLCH theme tokens, romantic palette, and extended utilities.",
+  "project_state.json": "Defines the project’s current state for a Valentine-themed interactive web page, listing implemented features, pending requests, and design notes. Captures UI behavior, styling requirements, and asset-handling expectations."
+}

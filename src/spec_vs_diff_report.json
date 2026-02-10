@@ -1,0 +1,34 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-10T11:20:49.893Z",
+  "summary": "The BuildRequest specifies no requirements or acceptance criteria. The only change is to project_state.json, which introduces multiple Valentine-page requirements/features (REQ-1..REQ-5) and related architectural notes that were not requested in the BuildRequest.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Introduced new requirements/features (REQ-1..REQ-5) describing a Valentine prompt UI (Yes/No), evasive No behavior, celebratory 'Good choice' meme image, romantic theme, and a frontend asset pipeline step.",
+      "reason": "BuildRequest explicitly lists \"Requirements: none\" and no acceptance criteria; these REQ items are newly added in the project state without being requested.",
+      "evidence": [
+        "project_state.json"
+      ]
+    },
+    {
+      "description": "Added/recorded an architectural decision to implement as a single static HTML file with embedded CSS/JS for offline iPad Chrome use.",
+      "reason": "BuildRequest does not request changing/adding architecture notes or specifying a single static HTML implementation; it only states constraints/non-goals and that the page is already implemented.",
+      "evidence": [
+        "project_state.json"
+      ]
+    },
+    {
+      "description": "Added new_feature_requests entries AR-1..AR-4 marked pending for the Valentine page functionality.",
+      "reason": "These are new scoped requests not present in the BuildRequest (which contains no requirements).",
+      "evidence": [
+        "project_state.json"
+      ]
+    }
+  ],
+  "confidence": 0.78,
+  "changed_files": [
+    "project_state.json"
+  ]
+}
